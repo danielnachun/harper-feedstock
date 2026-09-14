@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/Automattic/harper/archive/v${{ version }}.tar.gz
-  sha256: c9ebde7b159c7491ca3350f7e1706eb7e5c105d0b790e3d2119c31e589c16f20
+  sha256: 3db3c8233ea33b1ecb05cdbc96d0f3f16a22dcaab2dac0f26289f0fdce2d68ca
 
 build:
   number: 0
